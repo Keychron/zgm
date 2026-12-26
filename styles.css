@@ -495,6 +495,179 @@ a {
   line-height: 1.65;
 }
 
+/* ===== Section Heading ===== */
+.section-head {
+  max-width: 900px;
+  margin: 0 auto 36px;
+  text-align: center;
+}
+
+.section-eyebrow {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+
+.section-head h2 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+  text-wrap: balance;
+}
+
+.section-lead {
+  max-width: 780px;
+  margin: 0 auto;
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+/* ===== Case Study ===== */
+.case-study {
+  padding: 40px 0 40px;
+  scroll-margin-top: 72px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  padding: 28px 32px;
+  border-radius: var(--radius);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+}
+
+.stat-value {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 16px;
+}
+
+.stat-unit {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  color: var(--text-muted);
+}
+
+.stat-label {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.stat-detail {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.case-hardware {
+  margin-top: 28px;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.case-source {
+  max-width: 860px;
+  margin: 10px auto 0;
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+.case-source a {
+  color: var(--accent);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.case-source a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Early Access ===== */
+.early-access {
+  padding: 24px 0 16px;
+  scroll-margin-top: 72px;
+}
+
+.early-card {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  padding: 44px 48px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 10%, var(--bg-card)), var(--bg-card) 62%);
+  border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--border));
+}
+
+.early-copy {
+  flex: 1;
+}
+
+.early-copy h2 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin-bottom: 14px;
+}
+
+.early-copy p {
+  max-width: 660px;
+  font-size: 1rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.early-copy .section-eyebrow {
+  font-size: 0.78rem;
+  color: var(--accent);
+  line-height: 1.6;
+}
+
+.early-copy .early-hint {
+  margin-top: 12px;
+  color: var(--text);
+  font-weight: 500;
+}
+
+.early-action {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.early-email {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  transition: color var(--transition);
+}
+
+.early-email:hover {
+  color: var(--accent);
+}
+
 /* ===== CTA Section ===== */
 .cta {
   padding: 40px 0 32px;
@@ -592,6 +765,25 @@ a {
     grid-template-columns: repeat(2, 1fr);
   }
 
+  .section-head h2 {
+    font-size: 1.8rem;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .early-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
+    padding: 36px 32px;
+  }
+
+  .early-action {
+    align-items: flex-start;
+  }
+
   .footer-grid {
     grid-template-columns: 1fr 1fr;
     gap: 36px;
@@ -642,5 +834,57 @@ a {
 
   .cta-container {
     padding: 28px 20px;
+  }
+
+  .section-head h2 {
+    font-size: 1.5rem;
+  }
+
+  .section-lead {
+    font-size: 0.98rem;
+  }
+
+  .stats-grid {
+    gap: 12px;
+  }
+
+  .stat-card {
+    padding: 20px 18px;
+  }
+
+  .stat-value {
+    font-size: 2.1rem;
+    gap: 4px;
+    margin-bottom: 12px;
+  }
+
+  .stat-unit {
+    font-size: 1rem;
+  }
+
+  .stat-label {
+    font-size: 0.95rem;
+  }
+
+  .stat-detail {
+    font-size: 0.82rem;
+  }
+
+  .case-hardware {
+    font-size: 0.9rem;
+  }
+
+  .early-card {
+    padding: 28px 20px;
+  }
+
+  .early-copy h2 {
+    font-size: 1.4rem;
+  }
+
+  .early-action {
+    width: 100%;
+    align-items: stretch;
+    text-align: center;
   }
 }
