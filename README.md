@@ -10,6 +10,7 @@ Open source gaming mouse firmware built on Zephyr RTOS.
 - [Project Goals](#project-goals)
 - [Design Principles](#design-principles)
 - [Status](#status)
+- [Case Study: Keychron G6 HE](#case-study-keychron-g6-he)
 - [Planned Scope](#planned-scope)
 - [Roadmap](#roadmap)
 - [Planned Hardware Areas](#planned-hardware-areas)
@@ -61,6 +62,25 @@ This repository is currently in its early setup phase.
 At the moment, the repository mainly contains project scaffolding, policy files, and the initial project direction. Firmware sources, board support, build instructions, and flashing guidance are still being prepared.
 
 That means `zgm` is early, but it is intentionally early in public. The goal is not to wait until everything is finished before opening the door. The goal is to make the long-term direction visible and let the project grow into a useful open firmware platform in the open.
+
+## Case Study: Keychron G6 HE
+
+ZGM already runs on shipping hardware. The Keychron G6 HE ships with ZGM. RTINGS bought one at retail and ran it through its standard mouse test bench. These are the numbers it published on December 4, 2026.
+
+| Measurement | Result | Conditions |
+| --- | --- | --- |
+| Raw Performance | 9.9 | RTINGS score out of 10 |
+| FPS gaming | 9.6 | RTINGS score out of 10 |
+| Click latency | 1.0 ms | 8000 Hz wired (1.4 ms wireless) |
+| Sensor latency | 0.5 ms | 8000 Hz wired (0.7 ms wireless) |
+| Polling rate | 8000 Hz | Wired and 2.4 GHz wireless |
+| CPI variation | 0.01% | At 1600 CPI (CPI score: 10) |
+
+Hardware: PixArt PAW3955 sensor, Keychron MagOptic switches, 2.4 GHz, Bluetooth and USB.
+
+Scores and measurements are from RTINGS.com (test methodology v1.5.2). Click latency was measured in optical mode with debounce at 0 ms. Sensor latency is the faster of the two sensor modes for each connection. See the [full review at RTINGS](https://www.rtings.com/mouse/reviews/keychron/g6-he).
+
+The source code for this firmware is scheduled for public release in this repository in Q1 2027.
 
 ## Planned Scope
 
